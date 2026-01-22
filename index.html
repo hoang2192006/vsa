@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VSAI - Vietnamese Student Association in India</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <img class="logo1" src="/assets/img/logo.jpg" alt="logo">
+          <p>Vietnamese Students Association in India</p>
+        </div>
+        <button class="nav-toggle" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="/index.html" class="nav-link">Home</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="/event.html" class="nav-link">Events</a></li>
+          <li><a href="/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="/team.html" class="nav-link">Team</a></li>
+          <li><a href="/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>Vietnamese Student Association in India</h1>
+            <p>
+              Building bridges between Vietnam and India through education,
+              culture, and friendship
+            </p>
+            <div class="hero-buttons">
+              <a href="#about" class="btn btn-primary">Learn More</a>
+              <a href="#contact" class="btn btn-secondary">Join Us</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img class="logo2"
+              src="/assets/img/anhthanhlap.jpg"
+              alt="Vietnamese culture"
+            />
+            <div class="hero-badge">
+              <p class="badge-number">500+</p>
+              <p class="badge-text">Active Members</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave">
+        <svg
+          viewBox="0 0 1440 120"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z"
+            fill="white"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About VSAI</h2>
+          <p>
+            The Vietnamese Student Association in India (VSAI) is a vibrant
+            community dedicated to supporting Vietnamese students pursuing their
+            dreams in India. We create a home away from home.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Community</h3>
+            <p>
+              Building a strong, supportive community of Vietnamese students
+              across India
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                ></path>
+              </svg>
+            </div>
+            <h3>Cultural Heritage</h3>
+            <p>Preserving and promoting Vietnamese culture and traditions</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Academic Excellence</h3>
+            <p>
+              Supporting students in their academic journey and career
+              development
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                ></path>
+              </svg>
+            </div>
+            <h3>Global Connection</h3>
+            <p>
+              Fostering friendship and understanding between Vietnam and India
+            </p>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1708578200684-3aa944b73237?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwY29tbXVuaXR5JTIwZ2F0aGVyaW5nfGVufDF8fHx8MTc2OTA3NjM2OHww&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Student community"
+            />
+          </div>
+          <div class="about-text">
+            <h3>Our Mission</h3>
+            <p>
+              VSAI serves as a bridge between Vietnamese students and their host
+              country, India. We provide support, guidance, and resources to
+              help students thrive academically, socially, and culturally.
+            </p>
+            <p>
+              Through various events, workshops, and cultural celebrations, we
+              create opportunities for networking, learning, and growth. We also
+              work to strengthen the bonds between Vietnam and India through
+              educational and cultural exchange.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <p class="stat-number">15+</p>
+                <p class="stat-text">Cities</p>
+              </div>
+              <div class="stat">
+                <p class="stat-number">50+</p>
+                <p class="stat-text">Universities</p>
+              </div>
+              <div class="stat">
+                <p class="stat-number">100+</p>
+                <p class="stat-text">Events/Year</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+      <div class="container">
+        <div class="section-header">
+          <h2>Events & Activities</h2>
+          <p>
+            Join us for exciting events that celebrate Vietnamese culture,
+            support academic growth, and build lasting friendships.
+          </p>
+        </div>
+
+        <h3 class="subsection-title">Upcoming Events</h3>
+        <div class="events-grid">
+          <div class="event-card">
+            <img
+              src="https://images.unsplash.com/photo-1665714772835-64f827fbbdcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWV0bmFtJTIwdHJhZGl0aW9uYWwlMjBjdWx0dXJlfGVufDF8fHx8MTc2OTA3NTQ0Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Tết Festival"
+            />
+            <div class="event-content">
+              <span class="event-category">Cultural</span>
+              <h4>Tết Festival 2026</h4>
+              <p>
+                Celebrate Vietnamese Lunar New Year with traditional food,
+                performances, and games.
+              </p>
+              <div class="event-details">
+                <p>📅 February 06, 2026</p>
+                <p>🕐 6:00 PM - 10:00 PM</p>
+                <p>📍 Vietnam Embassy in India </p>
+              </div>
+              <button class="btn btn-primary">Register Now</button>
+            </div>
+          </div>
+
+          
+           
+               
+
+        <div class="past-events">
+          <h3 class="subsection-title">Past Events</h3>
+          <div class="past-events-grid">
+            <div class="past-event">Independence Day Celebration 2025</div>
+            <div class="past-event">Establishment of the Vietnamese Students’ Association in India</div>
+            
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2>Gallery</h2>
+          <p>Relive the memorable moments from our events and activities</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1665714772835-64f827fbbdcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWV0bmFtJTIwdHJhZGl0aW9uYWwlMjBjdWx0dXJlfGVufDF8fHx8MTc2OTA3NTQ0Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Cultural Festival"
+            />
+            <div class="gallery-overlay">
+              <p class="gallery-category">Events</p>
+              <h4>Cultural Festival</h4>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1708578200684-3aa944b73237?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwY29tbXVuaXR5JTIwZ2F0aGVyaW5nfGVufDF8fHx8MTc2OTA3NjM2OHww&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Community Gathering"
+            />
+            <div class="gallery-overlay">
+              <p class="gallery-category">Social</p>
+              <h4>Community Gathering</h4>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1764959086310-641ba2c22239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWV0bmFtJTIwZmxhZyUyMGN1bHR1cmV8ZW58MXx8fHwxNzY5MDc2MzY4fDA&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="National Day"
+            />
+            <div class="gallery-overlay">
+              <p class="gallery-category">Celebration</p>
+              <h4>National Day</h4>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1613892799031-bb981b2b6cd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwc3R1ZGVudHMlMjBjZWxlYnJhdGlvbnxlbnwxfHx8fDE3NjkwNzYzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Graduation"
+            />
+            <div class="gallery-overlay">
+              <p class="gallery-category">Academic</p>
+              <h4>Graduation Celebration</h4>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1756885375569-f04400d99cee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWV0bmFtZXNlJTIwc3R1ZGVudHMlMjBpbmRpYXxlbnwxfHx8fDE3NjkwNzYzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Student Meetup"
+            />
+            <div class="gallery-overlay">
+              <p class="gallery-category">Social</p>
+              <h4>Student Meetup</h4>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1665714772835-64f827fbbdcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWV0bmFtJTIwdHJhZGl0aW9uYWwlMjBjdWx0dXJlfGVufDF8fHx8MTc2OTA3NTQ0Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+              alt="Traditional Performance"
+            />
+            <div class="gallery-overlay">
+              <p class="gallery-category">Culture</p>
+              <h4>Traditional Performance</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-cta">
+          <button class="btn btn-primary">View More Photos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Team</h2>
+          <p>
+            Meet the dedicated leaders working to make VSAI a vibrant and
+            supportive community
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-avatar">NA</div>
+            <h3>Bùi Hoàng Long</h3>
+            <p class="team-position">President</p>
+            <p class="team-university">IIT Delhi</p>
+            <div class="team-social">
+              <a href="mailto:president@vsai.org">✉️</a>
+              <a href="#">💼</a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">TL</div>
+            <h3>Nguyễn Trung Hiếu</h3>
+            <p class="team-position">Vice President</p>
+            <p class="team-university">Delhi University</p>
+            <div class="team-social">
+              <a href="mailto:vicepresident@vsai.org">✉️</a>
+              <a href="#">💼</a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">LH</div>
+            <h3>Le Thu Huong</h3>
+            <p class="team-position">Secretary</p>
+            <p class="team-university">University of Mumbai</p>
+            <div class="team-social">
+              <a href="mailto:secretary@vsai.org">✉️</a>
+              <a href="#">💼</a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">PD</div>
+            <h3>Pham Van Dat</h3>
+            <p class="team-position">Treasurer</p>
+            <p class="team-university">BITS Pilani</p>
+            <div class="team-social">
+              <a href="mailto:treasurer@vsai.org">✉️</a>
+              <a href="#">💼</a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">VL</div>
+            <h3>Vo Thuy Linh</h3>
+            <p class="team-position">Cultural Director</p>
+            <p class="team-university">Bangalore University</p>
+            <div class="team-social">
+              <a href="mailto:cultural@vsai.org">✉️</a>
+              <a href="#">💼</a>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-avatar">DK</div>
+            <h3>Dang Quoc Khanh</h3>
+            <p class="team-position">Communications Head</p>
+            <p class="team-university">Pune University</p>
+            <div class="team-social">
+              <a href="mailto:communications@vsai.org">✉️</a>
+              <a href="#">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-cta">
+          <h3>Want to Join Our Team?</h3>
+          <p>
+            We're always looking for passionate students to help organize
+            events, support the community, and make a difference. Join us in
+            building a stronger Vietnamese student community in India!
+          </p>
+          <button class="btn btn-primary">Apply Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact Us</h2>
+          <p>
+            Have questions or want to get involved? We'd love to hear from you!
+          </p>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-form-wrapper">
+            <h3>Send us a Message</h3>
+            <form class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info-wrapper">
+            <div class="contact-info">
+              <h3>Get in Touch</h3>
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:vsaiishere@gmail.com">vsaiishere@gmail.com</a>
+                  
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <h4>Phone</h4>
+                  <p>+91 98765 43210</p>
+                  <p>+91 87654 32109</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <h4>Headquarters</h4>
+                  <a href="https://maps.app.goo.gl/K6YAYJJvewp49tFG9">New Delhi</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <h3>Follow Us</h3>
+              <p>
+                Stay connected on social media for the latest updates and events
+              </p>
+              <div class="social-links">
+                <a href="#">📘</a>
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>VSAI</h3>
+            <p>
+              Vietnamese Student Association in India - Building bridges,
+              creating opportunities, and fostering community.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#team">Team</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Study Guide</a></li>
+              <li><a href="#">Accommodation</a></li>
+              <li><a href="#">Visa Information</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#">Join VSAI</a></li>
+              <li><a href="#">Newsletter</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © 2026 Vietnamese Student Association in India. Made with ❤️ for
+            Vietnamese students
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
