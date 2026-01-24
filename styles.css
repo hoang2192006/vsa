@@ -832,3 +832,6 @@ html {
   display: flex;
   justify-content: space-around;
 }
+.shortcut {
+  border-radius: 50%;
+}
